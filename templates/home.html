@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+
+<!-- page title -->
+{% block title %} BOFC - Home {% endblock %}
+
+
+<!-- main content -->
+{% block content %}
+
+<!-- <style>
+  table td {
+      padding: 0;
+  }
+</style> -->
+
+<h2>HOME SWEET HOME</h2>
+<p>This is the static homepage content!</p>
+
+<!-- For testing raw returns -->
+<!-- code go here -->
+<!-- End testing raw returns-->
+
+
+{% if home_data %}
+    <p>This is the dynamcic homepage content!</p>
+{% else %}
+    <p><i>There doesn't seem to be any dynamic content available.</i></p>
+{% endif %}
+
+{% endblock %}
+<!-- end main content -->
